@@ -13,20 +13,22 @@
   </head>
   <body>
     <div
-      class="h-screen bg-[#f4f5f7] flex justify-center items-center max-w-sm mx-auto"
+      class="h-screen bg-[#f4f5f7] flex flex-col justify-center items-center max-w-sm mx-auto"
     >
-      <div></div>
+      <div class="w-[300px] h-[130px] flex justify-center items-center bg-[url(./assets/bg.png)] bg-cover">
+        <img src="assets/Group.png" alt="">
+      </div>
       <div>
         <form class="w-[350px] p-6 rounded-2xl bg-white">
           <div>
             <label class="label font-semibold">Mobile Number</label><br />
-            <input type="text" class="input mt-3 bg-[#f4f5f7] rounded-3xl" placeholder="Enter Your Number" />
+            <input type="text" id="mobile-number" class="input mt-3 bg-[#f4f5f7] rounded-3xl" placeholder="Enter Your Number"/>
           </div>
           <div class="mt-5">
             <label class="label font-semibold">4 Digit Pin</label><br />
-            <input type="password" class="input mt-3 bg-[#f4f5f7] rounded-3xl" placeholder="4 Digit Pin" />
+            <input type="password" id="pin" class="input mt-3 bg-[#f4f5f7] rounded-3xl" placeholder="4 Digit Pin" />
           </div>
-          <button class="btn bg-[#0874f2] mt-4 w-full rounded-3xl text-white">Login</button>
+          <button id="btn-login" class="btn bg-[#0874f2] mt-4 w-full rounded-3xl text-white">Login</button>
         </form>
       </div>
     </div>
