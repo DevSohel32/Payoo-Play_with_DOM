@@ -1,8 +1,10 @@
+// Login
+
 const loginButton = document.getElementById('btn-login');
 
 loginButton.addEventListener('click', function(e) {
     e.preventDefault();
-    const defaultNumber = "01773109810";
+    const defaultNumber = "01473334511";
     const defaultPin = "12345";
 
     const mobileNumber = document.getElementById('mobile-number').value;
@@ -17,3 +19,4 @@ loginButton.addEventListener('click', function(e) {
         console.log("Input received:", mobileNumber, pin);
     }
 });
+// Add Money
