@@ -19,4 +19,3 @@ loginButton.addEventListener('click', function(e) {
         console.log("Input received:", mobileNumber, pin);
     }
 });
-// Add Money

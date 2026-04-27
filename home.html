@@ -1,130 +1,192 @@
 <!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Payooo</title>
     <!-- Tailwind CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
     <!-- DaisyUI -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-</head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      .active {
+        background-color: #0874f21c;
+        border: solid #0874f2b3;
+        color: #0874f2;
+      }
+    </style>
+  </head>
 
-<body class="bg-[#f4f5f7] max-w-[550px] mx-auto">
-    <nav
-        class="min-h-[50px] flex justify-between items-center border-b border-[#66606036] px-4 py-2 sticky top-0 bg-white">
-        <div class="flex gap-2 justify-center items-center">
-            <img src="assets/Group.png" alt="Payooo Logo" class="w-[50px]" />
-            <div>
-                <h2 class="font-bold text-2xl">$ <span>0.00</span></h2>
-                <p class="text-[#08080880]">Available Balance</p>
-            </div>
-        </div>
+  <body class="bg-[#f4f5f7] max-w-[550px] mx-auto">
+    <nav class="navbar bg-base-100 shadow-sm justify-between items-center border-b border-[#66606036] px-4 py-2 sticky top-0 bg-white">
+      <div class="flex gap-2 justify-center items-center">
+        <img src="assets/Group.png" alt="Payooo Logo" class="w-[50px]" />
         <div>
-            <button class="btn text-[#08080880]">
-                <i class="fa-solid fa-arrow-right-from-bracket rotate-180"></i> log
-                out
-            </button>
+          <h2 class="font-bold text-2xl">
+            $ <span id="current_balance">4000</span>
+          </h2>
+          <p class="text-[#08080880]">Available Balance</p>
         </div>
+      </div>
+      <div class="flex gap-2">
+        <div class="dropdown dropdown-end">
+          <div
+            tabindex="0"
+            role="button"
+            class="btn btn-ghost btn-circle avatar"
+          >
+            <div class="w-10 rounded-full">
+              <img
+                alt="Tailwind CSS Navbar component"
+                src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+              />
+            </div>
+          </div>
+          <ul
+            tabindex="-1"
+            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+          >
+            <li>
+              <a class="justify-between">
+                Profile
+                <span class="badge">New</span>
+              </a>
+            </li>
+            <li><a>Settings</a></li>
+            <li><a>Logout</a></li>
+          </ul>
+        </div>
+      </div>
     </nav>
 
     <section class="container px-4 bg-white pb-8 rounded-b-3xl">
-        <div class="pt-8">
-            <h1 class="text-2xl font-bold">🔥Welcome to Payooo!</h1>
-            <p class="text-[#08080880]">
-                Enjoy easy and convenient financial services with us. Cashout charge
-                is low and transactions are fast.
-            </p>
+      <div class="pt-8">
+        <h1 class="text-2xl font-bold">🔥Welcome to Payooo!</h1>
+        <p class="text-[#08080880]">
+          Enjoy easy and convenient financial services with us. Cashout charge
+          is low and transactions are fast.
+        </p>
+      </div>
+      <div class="min-h-[250px] mt-6 grid grid-cols-3 gap-3">
+        <!-- card 1 -->
+        <div
+          class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center rounded-lg active"
+        >
+          <img src="./assets/wallet1.png" class="w-[30px]" />
+          <h2 class="text-lg font-semibold">Add Money</h2>
         </div>
-        <div class="min-h-[250px] mt-6 grid grid-cols-3 gap-3">
-            <!-- card 1 -->
-            <div
-                class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center rounded-lg">
-                <img src="./assets/wallet1.png" class="w-[30px]" />
-                <h2 class="text-[#080808b3] text-lg">Add Money</h2>
-            </div>
-            <!-- card 2 -->
-            <div
-                class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center rounded-lg">
-                <img src="./assets/send1.png" class="w-[30px]" />
-                <h2 class="text-[#080808b3] text-lg">Cash out</h2>
-            </div>
-            <!-- card 3 -->
-            <div
-                class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center rounded-lg">
-                <img src="./assets/money1.png" class="w-[30px]" />
-                <h2 class="text-[#080808b3] text-lg">Transfer Money</h2>
-            </div>
+        <!-- card 2 -->
+        <div
+          class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center text-[#080808b3] rounded-lg"
+        >
+          <img src="./assets/send1.png" class="w-[30px]" />
+          <h2 class="font-semibold text-lg">Cash out</h2>
+        </div>
+        <!-- card 3 -->
+        <div
+          class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center text-[#080808b3] rounded-lg"
+        >
+          <img src="./assets/money1.png" class="w-[30px]" />
+          <h2 class="font-semibold text-lg">Transfer Money</h2>
+        </div>
 
-            <!-- card 4 -->
-            <div
-                class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center rounded-lg">
-                <img src="./assets/purse1.png" class="w-[30px]" />
-                <h2 class="text-[#080808b3] text-lg">Pay Bill</h2>
-            </div>
-            <!-- card 5 -->
-            <div
-                class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center rounded-lg">
-                <img src="./assets/bonus1.png" class="w-[30px]" />
-                <h2 class="text-[#080808b3] text-lg">Get Bonus</h2>
-            </div>
-            <!-- card 6 -->
-            <div
-                class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center rounded-lg">
-                <img src="./assets/transaction1.png" class="w-[30px]" />
-                <h2 class="text-[#080808b3] text-lg">Transactions</h2>
-            </div>
+        <!-- card 4 -->
+        <div
+          class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center text-[#080808b3] rounded-lg"
+        >
+          <img src="./assets/purse1.png" class="w-[30px]" />
+          <h2 class="font-semibold text-lg">Pay Bill</h2>
         </div>
+        <!-- card 5 -->
+        <div
+          class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center text-[#080808b3] rounded-lg"
+        >
+          <img src="./assets/bonus1.png" class="w-[30px]" />
+          <h2 class="font-semibold text-lg">Get Bonus</h2>
+        </div>
+        <!-- card 6 -->
+        <div
+          class="border-2 border-[#66606036] flex flex-col justify-center items-center px-3 py-5 text-center text-[#080808b3] rounded-lg"
+        >
+          <img src="./assets/transaction1.png" class="w-[30px]" />
+          <h2 class="font-semibold text-lg">Transactions</h2>
+        </div>
+      </div>
     </section>
 
     <section class="container mx-auto px-4 py-8">
-        <h2 class="font-bold text-xl">Add Money</h2>
-        <form class="mt-6 p-6 rounded-2xl bg-white shadow-sm">
-            <div class="form-group mt-5">
-                <h2 class="font-bold text-gray-700">Select a Bank</h2>
-                <select name="payment_method" id="bank_select"
-                    class="input mt-3 bg-[#f4f5f7] text-black rounded-3xl w-full outline-none focus:ring-2 focus:ring-[#0874f2]">
-                    <option value="" disabled selected>Choose your payment method</option>
-                    <option value="bkash">bKash</option>
-                    <option value="nagad">Nagad</option>
-                    <option value="paypal">PayPal</option>
-                    <option value="stripe">Stripe</option>
-                </select>
-            </div>
+      <h2 class="font-bold text-xl">Add Money</h2>
+      <form class="mt-6 p-6 rounded-2xl bg-white shadow-sm">
+        <div class="form-group mt-5">
+          <h2 class="font-bold text-gray-700">Select a Bank</h2>
+          <select
+            name="payment_method"
+            id="bank_select"
+            class="input mt-3 bg-[#f4f5f7] text-black rounded-3xl w-full outline-none focus:ring-2 focus:ring-[#0874f2]"
+          >
+            <option value="" disabled selected>
+              Choose your payment method
+            </option>
+            <option value="bkash">bKash</option>
+            <option value="nagad">Nagad</option>
+            <option value="paypal">PayPal</option>
+            <option value="stripe">Stripe</option>
+          </select>
+        </div>
 
-            <div class="form-group mt-5">
-                <label class="label font-semibold text-gray-600">Bank Account Number</label>
-                <input type="text" id="account-number"
-                    class="input mt-3 bg-[#f4f5f7] rounded-3xl w-full p-4 outline-none focus:ring-2 focus:ring-[#0874f2]"
-                    placeholder="Enter 11 digit account number" />
-            </div>
+        <div class="form-group mt-5">
+          <label class="label font-semibold text-gray-600"
+            >Bank Account Number</label
+          >
+          <input
+            type="text"
+            id="account-number"
+            class="input mt-3 bg-[#f4f5f7] rounded-3xl w-full p-4 outline-none focus:ring-2 focus:ring-[#0874f2]"
+            placeholder="Enter 11 digit account number"
+          />
+        </div>
 
-            <div class="form-group mt-5">
-                <label class="label font-semibold text-gray-600">Amount to Add</label>
-                <input type="text" id="amount"
-                    class="input mt-3 bg-[#f4f5f7] rounded-3xl w-full p-4 outline-none focus:ring-2 focus:ring-[#0874f2]"
-                    placeholder="Enter Amount" />
-            </div>
+        <div class="form-group mt-5">
+          <label class="label font-semibold text-gray-600">Amount to Add</label>
+          <input
+            type="text"
+            id="amount"
+            class="input mt-3 bg-[#f4f5f7] rounded-3xl w-full p-4 outline-none focus:ring-2 focus:ring-[#0874f2]"
+            placeholder="Enter Amount"
+          />
+        </div>
 
-            <div class="form-group mt-5">
-                <label class="label font-semibold text-gray-600">Pin Number</label>
-                <input type="password" id="pin" maxlength="4"
-                    class="input mt-3 bg-[#f4f5f7] rounded-3xl w-full p-4 outline-none focus:ring-2 focus:ring-[#0874f2]"
-                    placeholder="Enter 4 Digit Pin" />
-            </div>
+        <div class="form-group mt-5">
+          <label class="label font-semibold text-gray-600">Pin Number</label>
+          <input
+            type="password"
+            id="pin"
+            maxlength="4"
+            class="input mt-3 bg-[#f4f5f7] rounded-3xl w-full p-4 outline-none focus:ring-2 focus:ring-[#0874f2]"
+            placeholder="Enter 4 Digit Pin"
+          />
+        </div>
 
-            <button id="btn-add-money"
-                class="btn bg-[#0874f2] mt-8 w-full p-4 rounded-3xl text-white font-bold hover:bg-[#065dc2] transition-colors">
-                Add Money
-            </button>
-        </form>
+        <button
+          id="btn-add-money"
+          class="btn bg-[#0874f2] mt-8 w-full p-4 rounded-3xl text-white font-bold hover:bg-[#065dc2] transition-colors"
+        >
+          Add Money
+        </button>
+      </form>
     </section>
-    <script src="js/script.js"></script>
-</body>
-
+    <script src="js/home.js"></script>
+  </body>
 </html>
